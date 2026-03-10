@@ -5,6 +5,6 @@
     "rubbersheep.gi",
     "streetsidesoftware.code-spell-checker",
     "vadimcn.vscode-lldb",
-    "prettier.prettier-vscode"
+    "esbenp.prettier-vscode"
   ]
 }
