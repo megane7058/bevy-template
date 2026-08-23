@@ -1,4 +1,11 @@
 {
-  "dictionaries": ["rust", "gaming-terms", "game-development"],
-  "words": ["framepace"]
+  "dictionaries": [
+    "rust",
+    "gaming-terms",
+    "game-development"
+  ],
+  "words": [
+    "egui",
+    "framepace"
+  ]
 }
